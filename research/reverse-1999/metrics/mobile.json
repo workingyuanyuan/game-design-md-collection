@@ -1,0 +1,2626 @@
+{
+  "measuredAt": "2026-12-27T07:40:24.627Z",
+  "base": "https://yuanaruru.com/reverse1999-wiki/",
+  "chrome": "156.0.8078.47",
+  "profile": "mobile",
+  "throttle": true,
+  "rounds": 3,
+  "samples": [
+    {
+      "route": "home",
+      "url": "https://yuanaruru.com/reverse1999-wiki/",
+      "round": 1,
+      "state": "cold",
+      "lcp": 7688,
+      "lcpTag": "IMG",
+      "cls": 0,
+      "fcp": 5740,
+      "ttfb": 1560.699999988079,
+      "dcl": 6406.0999999940395,
+      "load": 7681.5,
+      "htmlBody": 98838,
+      "htmlEncoded": 15209,
+      "sidebarBytes": 65293,
+      "articleBytes": 16006,
+      "sidebarLinks": 286,
+      "tables": 2,
+      "tableRowsMax": 6,
+      "overflow": 0,
+      "totals": {
+        "html": {
+          "requests": 1,
+          "bytes": 15673,
+          "cacheHits": 0
+        },
+        "css": {
+          "requests": 2,
+          "bytes": 185994,
+          "cacheHits": 0
+        },
+        "js": {
+          "requests": 6,
+          "bytes": 32440,
+          "cacheHits": 0
+        },
+        "image": {
+          "requests": 2,
+          "bytes": 161065,
+          "cacheHits": 0
+        },
+        "font": {
+          "requests": 1,
+          "bytes": 19007,
+          "cacheHits": 0
+        },
+        "other": {
+          "requests": 1,
+          "bytes": 453,
+          "cacheHits": 0
+        }
+      },
+      "fontFamilies": {
+        "tc": {
+          "requests": 1,
+          "bytes": 19007
+        }
+      },
+      "cachePolicy": {
+        "html": {
+          "cacheControl": "max-age=600",
+          "encoding": "gzip"
+        },
+        "css": {
+          "cacheControl": "max-age=600",
+          "encoding": "gzip"
+        },
+        "image": {
+          "cacheControl": "max-age=600",
+          "encoding": null
+        },
+        "font": {
+          "cacheControl": "max-age=600",
+          "encoding": null
+        }
+      },
+      "external": 0,
+      "revalidated": 0,
+      "errors": {},
+      "httpErrors": {},
+      "consoleErrors": {},
+      "largest": [
+        {
+          "path": "/reverse1999-wiki/_astro/common.FcAj64F-.css",
+          "type": "css",
+          "bytes": 184726
+        },
+        {
+          "path": "/reverse1999-wiki/art/key-visual.webp",
+          "type": "image",
+          "bytes": 110368
+        },
+        {
+          "path": "/reverse1999-wiki/_astro/grain.pZYEsIrY.png",
+          "type": "image",
+          "bytes": 50697
+        },
+        {
+          "path": "/reverse1999-wiki/_astro/ui-core.BBiIEyCU.js",
+          "type": "js",
+          "bytes": 27217
+        },
+        {
+          "path": "/reverse1999-wiki/_astro/noto-serif-tc-latin-600-normal.Cq080lCI.woff2",
+          "type": "font",
+          "bytes": 19007
+        }
+      ]
+    },
+    {
+      "route": "home",
+      "url": "https://yuanaruru.com/reverse1999-wiki/",
+      "round": 1,
+      "state": "warm",
+      "lcp": 352,
+      "lcpTag": "IMG",
+      "cls": 0,
+      "fcp": 212,
+      "ttfb": 1.2999999970197678,
+      "dcl": 349.09999999403954,
+      "load": 352.79999999701977,
+      "htmlBody": 98838,
+      "htmlEncoded": 15209,
+      "sidebarBytes": 65293,
+      "articleBytes": 16006,
+      "sidebarLinks": 286,
+      "tables": 2,
+      "tableRowsMax": 6,
+      "overflow": 0,
+      "totals": {
+        "html": {
+          "requests": 1,
+          "bytes": 0,
+          "cacheHits": 1
+        },
+        "css": {
+          "requests": 2,
+          "bytes": 0,
+          "cacheHits": 2
+        },
+        "js": {
+          "requests": 6,
+          "bytes": 0,
+          "cacheHits": 6
+        },
+        "image": {
+          "requests": 2,
+          "bytes": 0,
+          "cacheHits": 2
+        },
+        "font": {
+          "requests": 1,
+          "bytes": 0,
+          "cacheHits": 1
+        },
+        "other": {
+          "requests": 1,
+          "bytes": 0,
+          "cacheHits": 1
+        }
+      },
+      "fontFamilies": {
+        "tc": {
+          "requests": 1,
+          "bytes": 0
+        }
+      },
+      "cachePolicy": {
+        "html": {
+          "cacheControl": "max-age=600",
+          "encoding": "gzip"
+        },
+        "css": {
+          "cacheControl": "max-age=600",
+          "encoding": "gzip"
+        },
+        "image": {
+          "cacheControl": "max-age=600",
+          "encoding": null
+        },
+        "font": {
+          "cacheControl": "max-age=600",
+          "encoding": null
+        }
+      },
+      "external": 0,
+      "revalidated": 0,
+      "errors": {},
+      "httpErrors": {},
+      "consoleErrors": {},
+      "largest": [
+        {
+          "path": "/reverse1999-wiki/",
+          "type": "html",
+          "bytes": 0
+        },
+        {
+          "path": "/reverse1999-wiki/_astro/common.FcAj64F-.css",
+          "type": "css",
+          "bytes": 0
+        },
+        {
+          "path": "/reverse1999-wiki/_astro/page.cNngjUgL.js",
+          "type": "js",
+          "bytes": 0
+        },
+        {
+          "path": "/reverse1999-wiki/_astro/Search.astro_astro_type_script_index_0_lang.CLC_zGv7.js",
+          "type": "js",
+          "bytes": 0
+        },
+        {
+          "path": "/reverse1999-wiki/_astro/MobileTableOfContents.astro_astro_type_script_index_0_lang.C3fM4Kra.js",
+          "type": "js",
+          "bytes": 0
+        }
+      ]
+    },
+    {
+      "route": "arcanist-zh-tw",
+      "url": "https://yuanaruru.com/reverse1999-wiki/zh-tw/arcanists/sonetto/",
+      "round": 1,
+      "state": "cold",
+      "lcp": 3264,
+      "lcpTag": "IMG",
+      "cls": 0,
+      "fcp": 3112,
+      "ttfb": 1392.2000000029802,
+      "dcl": 3423.5,
+      "load": 7474,
+      "htmlBody": 103001,
+      "htmlEncoded": 17682,
+      "sidebarBytes": 66968,
+      "articleBytes": 17344,
+      "sidebarLinks": 286,
+      "tables": 4,
+      "tableRowsMax": 12,
+      "overflow": 0,
+      "totals": {
+        "html": {
+          "requests": 1,
+          "bytes": 18122,
+          "cacheHits": 0
+        },
+        "css": {
+          "requests": 2,
+          "bytes": 185512,
+          "cacheHits": 0
+        },
+        "js": {
+          "requests": 6,
+          "bytes": 32371,
+          "cacheHits": 0
+        },
+        "image": {
+          "requests": 2,
+          "bytes": 143164,
+          "cacheHits": 0
+        },
+        "font": {
+          "requests": 16,
+          "bytes": 758631,
+          "cacheHits": 0
+        },
+        "other": {
+          "requests": 1,
+          "bytes": 528,
+          "cacheHits": 0
+        }
+      },
+      "fontFamilies": {
+        "tc": {
+          "requests": 16,
+          "bytes": 758631
+        }
+      },
+      "cachePolicy": {
+        "html": {
+          "cacheControl": "max-age=600",
+          "encoding": "gzip"
+        },
+        "css": {
+          "cacheControl": "max-age=600",
+          "encoding": "gzip"
+        },
+        "image": {
+          "cacheControl": "max-age=600",
+          "encoding": null
+        },
+        "font": {
+          "cacheControl": "max-age=600",
+          "encoding": null
+        }
+      },
+      "external": 0,
+      "revalidated": 0,
+      "errors": {},
+      "httpErrors": {},
+      "consoleErrors": {},
+      "largest": [
+        {
+          "path": "/reverse1999-wiki/_astro/common.FcAj64F-.css",
+          "type": "css",
+          "bytes": 184335
+        },
+        {
+          "path": "/reverse1999-wiki/art/characters/sonetto.webp",
+          "type": "image",
+          "bytes": 92521
+        },
+        {
+          "path": "/reverse1999-wiki/_astro/noto-serif-tc-118-600-normal.e5xOg2oP.woff2",
+          "type": "font",
+          "bytes": 61252
+        },
+        {
+          "path": "/reverse1999-wiki/_astro/noto-serif-tc-114-600-normal.sOLxFn2r.woff2",
+          "type": "font",
+          "bytes": 55684
+        },
+        {
+          "path": "/reverse1999-wiki/_astro/noto-serif-tc-115-600-normal.ITUFG-Ue.woff2",
+          "type": "font",
+          "bytes": 53324
+        }
+      ]
+    },
+    {
+      "route": "arcanist-zh-tw",
+      "url": "https://yuanaruru.com/reverse1999-wiki/zh-tw/arcanists/sonetto/",
+      "round": 1,
+      "state": "warm",
+      "lcp": 528,
+      "lcpTag": "IMG",
+      "cls": 0,
+      "fcp": 264,
+      "ttfb": 1.4000000059604645,
+      "dcl": 558.3000000119209,
+      "load": 567.1000000089407,
+      "htmlBody": 103001,
+      "htmlEncoded": 17682,
+      "sidebarBytes": 66968,
+      "articleBytes": 17344,
+      "sidebarLinks": 286,
+      "tables": 4,
+      "tableRowsMax": 12,
+      "overflow": 0,
+      "totals": {
+        "html": {
+          "requests": 1,
+          "bytes": 0,
+          "cacheHits": 1
+        },
+        "css": {
+          "requests": 2,
+          "bytes": 0,
+          "cacheHits": 2
+        },
+        "js": {
+          "requests": 6,
+          "bytes": 0,
+          "cacheHits": 6
+        },
+        "image": {
+          "requests": 2,
+          "bytes": 0,
+          "cacheHits": 2
+        },
+        "font": {
+          "requests": 16,
+          "bytes": 0,
+          "cacheHits": 16
+        },
+        "other": {
+          "requests": 1,
+          "bytes": 0,
+          "cacheHits": 1
+        }
+      },
+      "fontFamilies": {
+        "tc": {
+          "requests": 16,
+          "bytes": 0
+        }
+      },
+      "cachePolicy": {
+        "html": {
+          "cacheControl": "max-age=600",
+          "encoding": "gzip"
+        },
+        "css": {
+          "cacheControl": "max-age=600",
+          "encoding": "gzip"
+        },
+        "image": {
+          "cacheControl": "max-age=600",
+          "encoding": null
+        },
+        "font": {
+          "cacheControl": "max-age=600",
+          "encoding": null
+        }
+      },
+      "external": 0,
+      "revalidated": 0,
+      "errors": {},
+      "httpErrors": {},
+      "consoleErrors": {},
+      "largest": [
+        {
+          "path": "/reverse1999-wiki/zh-tw/arcanists/sonetto/",
+          "type": "html",
+          "bytes": 0
+        },
+        {
+          "path": "/reverse1999-wiki/_astro/common.FcAj64F-.css",
+          "type": "css",
+          "bytes": 0
+        },
+        {
+          "path": "/reverse1999-wiki/_astro/page.cNngjUgL.js",
+          "type": "js",
+          "bytes": 0
+        },
+        {
+          "path": "/reverse1999-wiki/_astro/Search.astro_astro_type_script_index_0_lang.CLC_zGv7.js",
+          "type": "js",
+          "bytes": 0
+        },
+        {
+          "path": "/reverse1999-wiki/_astro/MobileTableOfContents.astro_astro_type_script_index_0_lang.C3fM4Kra.js",
+          "type": "js",
+          "bytes": 0
+        }
+      ]
+    },
+    {
+      "route": "story-long-zh-tw",
+      "url": "https://yuanaruru.com/reverse1999-wiki/zh-tw/story/floor-it-to-the-golden-city/02/",
+      "round": 1,
+      "state": "cold",
+      "lcp": 5296,
+      "lcpTag": "HEADER",
+      "cls": 0,
+      "fcp": 2428,
+      "ttfb": 985.1000000089407,
+      "dcl": 2861.5,
+      "load": 7222.5,
+      "htmlBody": 113019,
+      "htmlEncoded": 28682,
+      "sidebarBytes": 10696,
+      "articleBytes": 73913,
+      "sidebarLinks": 11,
+      "tables": 1,
+      "tableRowsMax": 7,
+      "overflow": 0,
+      "totals": {
+        "html": {
+          "requests": 1,
+          "bytes": 29119,
+          "cacheHits": 0
+        },
+        "css": {
+          "requests": 2,
+          "bytes": 185574,
+          "cacheHits": 0
+        },
+        "js": {
+          "requests": 6,
+          "bytes": 32412,
+          "cacheHits": 0
+        },
+        "image": {
+          "requests": 1,
+          "bytes": 50662,
+          "cacheHits": 0
+        },
+        "font": {
+          "requests": 18,
+          "bytes": 847815,
+          "cacheHits": 0
+        },
+        "other": {
+          "requests": 1,
+          "bytes": 467,
+          "cacheHits": 0
+        }
+      },
+      "fontFamilies": {
+        "tc": {
+          "requests": 18,
+          "bytes": 847815
+        }
+      },
+      "cachePolicy": {
+        "html": {
+          "cacheControl": "max-age=600",
+          "encoding": "gzip"
+        },
+        "css": {
+          "cacheControl": "max-age=600",
+          "encoding": "gzip"
+        },
+        "image": {
+          "cacheControl": "max-age=600",
+          "encoding": null
+        },
+        "font": {
+          "cacheControl": "max-age=600",
+          "encoding": null
+        }
+      },
+      "external": 0,
+      "revalidated": 0,
+      "errors": {},
+      "httpErrors": {},
+      "consoleErrors": {},
+      "largest": [
+        {
+          "path": "/reverse1999-wiki/_astro/common.FcAj64F-.css",
+          "type": "css",
+          "bytes": 184341
+        },
+        {
+          "path": "/reverse1999-wiki/_astro/noto-serif-tc-118-600-normal.e5xOg2oP.woff2",
+          "type": "font",
+          "bytes": 61235
+        },
+        {
+          "path": "/reverse1999-wiki/_astro/noto-serif-tc-114-600-normal.sOLxFn2r.woff2",
+          "type": "font",
+          "bytes": 55741
+        },
+        {
+          "path": "/reverse1999-wiki/_astro/noto-serif-tc-115-600-normal.ITUFG-Ue.woff2",
+          "type": "font",
+          "bytes": 53172
+        },
+        {
+          "path": "/reverse1999-wiki/_astro/noto-serif-tc-116-600-normal.BrVpd5A_.woff2",
+          "type": "font",
+          "bytes": 52025
+        }
+      ]
+    },
+    {
+      "route": "story-long-zh-tw",
+      "url": "https://yuanaruru.com/reverse1999-wiki/zh-tw/story/floor-it-to-the-golden-city/02/",
+      "round": 1,
+      "state": "warm",
+      "lcp": 228,
+      "lcpTag": "HEADER",
+      "cls": 0,
+      "fcp": 228,
+      "ttfb": 2.2999999970197678,
+      "dcl": 831.2000000029802,
+      "load": 846.2999999970198,
+      "htmlBody": 113019,
+      "htmlEncoded": 28682,
+      "sidebarBytes": 10696,
+      "articleBytes": 73913,
+      "sidebarLinks": 11,
+      "tables": 1,
+      "tableRowsMax": 7,
+      "overflow": 0,
+      "totals": {
+        "html": {
+          "requests": 1,
+          "bytes": 0,
+          "cacheHits": 1
+        },
+        "css": {
+          "requests": 2,
+          "bytes": 0,
+          "cacheHits": 2
+        },
+        "js": {
+          "requests": 6,
+          "bytes": 0,
+          "cacheHits": 6
+        },
+        "image": {
+          "requests": 1,
+          "bytes": 0,
+          "cacheHits": 1
+        },
+        "font": {
+          "requests": 18,
+          "bytes": 0,
+          "cacheHits": 18
+        },
+        "other": {
+          "requests": 1,
+          "bytes": 0,
+          "cacheHits": 1
+        }
+      },
+      "fontFamilies": {
+        "tc": {
+          "requests": 18,
+          "bytes": 0
+        }
+      },
+      "cachePolicy": {
+        "html": {
+          "cacheControl": "max-age=600",
+          "encoding": "gzip"
+        },
+        "css": {
+          "cacheControl": "max-age=600",
+          "encoding": "gzip"
+        },
+        "image": {
+          "cacheControl": "max-age=600",
+          "encoding": null
+        },
+        "font": {
+          "cacheControl": "max-age=600",
+          "encoding": null
+        }
+      },
+      "external": 0,
+      "revalidated": 0,
+      "errors": {},
+      "httpErrors": {},
+      "consoleErrors": {},
+      "largest": [
+        {
+          "path": "/reverse1999-wiki/zh-tw/story/floor-it-to-the-golden-city/02/",
+          "type": "html",
+          "bytes": 0
+        },
+        {
+          "path": "/reverse1999-wiki/_astro/common.FcAj64F-.css",
+          "type": "css",
+          "bytes": 0
+        },
+        {
+          "path": "/reverse1999-wiki/_astro/page.cNngjUgL.js",
+          "type": "js",
+          "bytes": 0
+        },
+        {
+          "path": "/reverse1999-wiki/_astro/Search.astro_astro_type_script_index_0_lang.CLC_zGv7.js",
+          "type": "js",
+          "bytes": 0
+        },
+        {
+          "path": "/reverse1999-wiki/_astro/MobileTableOfContents.astro_astro_type_script_index_0_lang.C3fM4Kra.js",
+          "type": "js",
+          "bytes": 0
+        }
+      ]
+    },
+    {
+      "route": "resonance-zh-tw",
+      "url": "https://yuanaruru.com/reverse1999-wiki/zh-tw/systems/resonance/",
+      "round": 1,
+      "state": "cold",
+      "lcp": 4548,
+      "lcpTag": "HEADER",
+      "cls": 0,
+      "fcp": 2064,
+      "ttfb": 700.7000000029802,
+      "dcl": 2603.9000000059605,
+      "load": 5424,
+      "htmlBody": 117014,
+      "htmlEncoded": 21520,
+      "sidebarBytes": 66960,
+      "articleBytes": 31923,
+      "sidebarLinks": 286,
+      "tables": 8,
+      "tableRowsMax": 25,
+      "overflow": 0,
+      "totals": {
+        "html": {
+          "requests": 1,
+          "bytes": 21956,
+          "cacheHits": 0
+        },
+        "css": {
+          "requests": 2,
+          "bytes": 185591,
+          "cacheHits": 0
+        },
+        "js": {
+          "requests": 6,
+          "bytes": 32293,
+          "cacheHits": 0
+        },
+        "image": {
+          "requests": 1,
+          "bytes": 50595,
+          "cacheHits": 0
+        },
+        "font": {
+          "requests": 12,
+          "bytes": 560838,
+          "cacheHits": 0
+        },
+        "other": {
+          "requests": 1,
+          "bytes": 449,
+          "cacheHits": 0
+        }
+      },
+      "fontFamilies": {
+        "tc": {
+          "requests": 12,
+          "bytes": 560838
+        }
+      },
+      "cachePolicy": {
+        "html": {
+          "cacheControl": "max-age=600",
+          "encoding": "gzip"
+        },
+        "css": {
+          "cacheControl": "max-age=600",
+          "encoding": "gzip"
+        },
+        "image": {
+          "cacheControl": "max-age=600",
+          "encoding": null
+        },
+        "font": {
+          "cacheControl": "max-age=600",
+          "encoding": null
+        }
+      },
+      "external": 0,
+      "revalidated": 0,
+      "errors": {},
+      "httpErrors": {},
+      "consoleErrors": {},
+      "largest": [
+        {
+          "path": "/reverse1999-wiki/_astro/common.FcAj64F-.css",
+          "type": "css",
+          "bytes": 184337
+        },
+        {
+          "path": "/reverse1999-wiki/_astro/noto-serif-tc-118-600-normal.e5xOg2oP.woff2",
+          "type": "font",
+          "bytes": 61323
+        },
+        {
+          "path": "/reverse1999-wiki/_astro/noto-serif-tc-114-600-normal.sOLxFn2r.woff2",
+          "type": "font",
+          "bytes": 55612
+        },
+        {
+          "path": "/reverse1999-wiki/_astro/noto-serif-tc-115-600-normal.ITUFG-Ue.woff2",
+          "type": "font",
+          "bytes": 53179
+        },
+        {
+          "path": "/reverse1999-wiki/_astro/noto-serif-tc-119-600-normal.cIoF1_ZL.woff2",
+          "type": "font",
+          "bytes": 51915
+        }
+      ]
+    },
+    {
+      "route": "resonance-zh-tw",
+      "url": "https://yuanaruru.com/reverse1999-wiki/zh-tw/systems/resonance/",
+      "round": 1,
+      "state": "warm",
+      "lcp": 228,
+      "lcpTag": "HEADER",
+      "cls": 0,
+      "fcp": 228,
+      "ttfb": 1.300000011920929,
+      "dcl": 548.9000000059605,
+      "load": 552.8000000119209,
+      "htmlBody": 117014,
+      "htmlEncoded": 21520,
+      "sidebarBytes": 66960,
+      "articleBytes": 31923,
+      "sidebarLinks": 286,
+      "tables": 8,
+      "tableRowsMax": 25,
+      "overflow": 0,
+      "totals": {
+        "html": {
+          "requests": 1,
+          "bytes": 0,
+          "cacheHits": 1
+        },
+        "css": {
+          "requests": 2,
+          "bytes": 0,
+          "cacheHits": 2
+        },
+        "js": {
+          "requests": 6,
+          "bytes": 0,
+          "cacheHits": 6
+        },
+        "image": {
+          "requests": 1,
+          "bytes": 0,
+          "cacheHits": 1
+        },
+        "font": {
+          "requests": 12,
+          "bytes": 0,
+          "cacheHits": 12
+        },
+        "other": {
+          "requests": 1,
+          "bytes": 0,
+          "cacheHits": 1
+        }
+      },
+      "fontFamilies": {
+        "tc": {
+          "requests": 12,
+          "bytes": 0
+        }
+      },
+      "cachePolicy": {
+        "html": {
+          "cacheControl": "max-age=600",
+          "encoding": "gzip"
+        },
+        "css": {
+          "cacheControl": "max-age=600",
+          "encoding": "gzip"
+        },
+        "image": {
+          "cacheControl": "max-age=600",
+          "encoding": null
+        },
+        "font": {
+          "cacheControl": "max-age=600",
+          "encoding": null
+        }
+      },
+      "external": 0,
+      "revalidated": 0,
+      "errors": {},
+      "httpErrors": {},
+      "consoleErrors": {},
+      "largest": [
+        {
+          "path": "/reverse1999-wiki/zh-tw/systems/resonance/",
+          "type": "html",
+          "bytes": 0
+        },
+        {
+          "path": "/reverse1999-wiki/_astro/common.FcAj64F-.css",
+          "type": "css",
+          "bytes": 0
+        },
+        {
+          "path": "/reverse1999-wiki/_astro/page.cNngjUgL.js",
+          "type": "js",
+          "bytes": 0
+        },
+        {
+          "path": "/reverse1999-wiki/_astro/Search.astro_astro_type_script_index_0_lang.CLC_zGv7.js",
+          "type": "js",
+          "bytes": 0
+        },
+        {
+          "path": "/reverse1999-wiki/_astro/MobileTableOfContents.astro_astro_type_script_index_0_lang.C3fM4Kra.js",
+          "type": "js",
+          "bytes": 0
+        }
+      ]
+    },
+    {
+      "route": "home",
+      "url": "https://yuanaruru.com/reverse1999-wiki/",
+      "round": 2,
+      "state": "cold",
+      "lcp": 2856,
+      "lcpTag": "IMG",
+      "cls": 0,
+      "fcp": 2656,
+      "ttfb": 687,
+      "dcl": 3017.5,
+      "load": 3213.4000000059605,
+      "htmlBody": 98838,
+      "htmlEncoded": 15209,
+      "sidebarBytes": 65293,
+      "articleBytes": 16006,
+      "sidebarLinks": 286,
+      "tables": 2,
+      "tableRowsMax": 6,
+      "overflow": 0,
+      "totals": {
+        "html": {
+          "requests": 1,
+          "bytes": 15638,
+          "cacheHits": 0
+        },
+        "css": {
+          "requests": 2,
+          "bytes": 185544,
+          "cacheHits": 0
+        },
+        "js": {
+          "requests": 6,
+          "bytes": 32547,
+          "cacheHits": 0
+        },
+        "image": {
+          "requests": 2,
+          "bytes": 160639,
+          "cacheHits": 0
+        },
+        "font": {
+          "requests": 1,
+          "bytes": 18965,
+          "cacheHits": 0
+        },
+        "other": {
+          "requests": 1,
+          "bytes": 407,
+          "cacheHits": 0
+        }
+      },
+      "fontFamilies": {
+        "tc": {
+          "requests": 1,
+          "bytes": 18965
+        }
+      },
+      "cachePolicy": {
+        "html": {
+          "cacheControl": "max-age=600",
+          "encoding": "gzip"
+        },
+        "css": {
+          "cacheControl": "max-age=600",
+          "encoding": "gzip"
+        },
+        "image": {
+          "cacheControl": "max-age=600",
+          "encoding": null
+        },
+        "font": {
+          "cacheControl": "max-age=600",
+          "encoding": null
+        }
+      },
+      "external": 0,
+      "revalidated": 0,
+      "errors": {},
+      "httpErrors": {},
+      "consoleErrors": {},
+      "largest": [
+        {
+          "path": "/reverse1999-wiki/_astro/common.FcAj64F-.css",
+          "type": "css",
+          "bytes": 184333
+        },
+        {
+          "path": "/reverse1999-wiki/art/key-visual.webp",
+          "type": "image",
+          "bytes": 110092
+        },
+        {
+          "path": "/reverse1999-wiki/_astro/grain.pZYEsIrY.png",
+          "type": "image",
+          "bytes": 50547
+        },
+        {
+          "path": "/reverse1999-wiki/_astro/ui-core.BBiIEyCU.js",
+          "type": "js",
+          "bytes": 27233
+        },
+        {
+          "path": "/reverse1999-wiki/_astro/noto-serif-tc-latin-600-normal.Cq080lCI.woff2",
+          "type": "font",
+          "bytes": 18965
+        }
+      ]
+    },
+    {
+      "route": "home",
+      "url": "https://yuanaruru.com/reverse1999-wiki/",
+      "round": 2,
+      "state": "warm",
+      "lcp": 460,
+      "lcpTag": "IMG",
+      "cls": 0,
+      "fcp": 276,
+      "ttfb": 1.4000000059604645,
+      "dcl": 457.70000000298023,
+      "load": 467.70000000298023,
+      "htmlBody": 98838,
+      "htmlEncoded": 15209,
+      "sidebarBytes": 65293,
+      "articleBytes": 16006,
+      "sidebarLinks": 286,
+      "tables": 2,
+      "tableRowsMax": 6,
+      "overflow": 0,
+      "totals": {
+        "html": {
+          "requests": 1,
+          "bytes": 0,
+          "cacheHits": 1
+        },
+        "css": {
+          "requests": 2,
+          "bytes": 0,
+          "cacheHits": 2
+        },
+        "js": {
+          "requests": 6,
+          "bytes": 0,
+          "cacheHits": 6
+        },
+        "image": {
+          "requests": 2,
+          "bytes": 0,
+          "cacheHits": 2
+        },
+        "font": {
+          "requests": 1,
+          "bytes": 0,
+          "cacheHits": 1
+        },
+        "other": {
+          "requests": 1,
+          "bytes": 0,
+          "cacheHits": 1
+        }
+      },
+      "fontFamilies": {
+        "tc": {
+          "requests": 1,
+          "bytes": 0
+        }
+      },
+      "cachePolicy": {
+        "html": {
+          "cacheControl": "max-age=600",
+          "encoding": "gzip"
+        },
+        "css": {
+          "cacheControl": "max-age=600",
+          "encoding": "gzip"
+        },
+        "image": {
+          "cacheControl": "max-age=600",
+          "encoding": null
+        },
+        "font": {
+          "cacheControl": "max-age=600",
+          "encoding": null
+        }
+      },
+      "external": 0,
+      "revalidated": 0,
+      "errors": {},
+      "httpErrors": {},
+      "consoleErrors": {},
+      "largest": [
+        {
+          "path": "/reverse1999-wiki/",
+          "type": "html",
+          "bytes": 0
+        },
+        {
+          "path": "/reverse1999-wiki/_astro/common.FcAj64F-.css",
+          "type": "css",
+          "bytes": 0
+        },
+        {
+          "path": "/reverse1999-wiki/_astro/page.cNngjUgL.js",
+          "type": "js",
+          "bytes": 0
+        },
+        {
+          "path": "/reverse1999-wiki/_astro/Search.astro_astro_type_script_index_0_lang.CLC_zGv7.js",
+          "type": "js",
+          "bytes": 0
+        },
+        {
+          "path": "/reverse1999-wiki/_astro/MobileTableOfContents.astro_astro_type_script_index_0_lang.C3fM4Kra.js",
+          "type": "js",
+          "bytes": 0
+        }
+      ]
+    },
+    {
+      "route": "arcanist-zh-tw",
+      "url": "https://yuanaruru.com/reverse1999-wiki/zh-tw/arcanists/sonetto/",
+      "round": 2,
+      "state": "cold",
+      "lcp": 2304,
+      "lcpTag": "IMG",
+      "cls": 0,
+      "fcp": 2104,
+      "ttfb": 197.40000000596046,
+      "dcl": 2581.7000000029802,
+      "load": 6444.5,
+      "htmlBody": 103001,
+      "htmlEncoded": 17682,
+      "sidebarBytes": 66968,
+      "articleBytes": 17344,
+      "sidebarLinks": 286,
+      "tables": 4,
+      "tableRowsMax": 12,
+      "overflow": 0,
+      "totals": {
+        "html": {
+          "requests": 1,
+          "bytes": 18121,
+          "cacheHits": 0
+        },
+        "css": {
+          "requests": 2,
+          "bytes": 185531,
+          "cacheHits": 0
+        },
+        "js": {
+          "requests": 6,
+          "bytes": 32598,
+          "cacheHits": 0
+        },
+        "image": {
+          "requests": 2,
+          "bytes": 143169,
+          "cacheHits": 0
+        },
+        "font": {
+          "requests": 16,
+          "bytes": 757289,
+          "cacheHits": 0
+        },
+        "other": {
+          "requests": 1,
+          "bytes": 441,
+          "cacheHits": 0
+        }
+      },
+      "fontFamilies": {
+        "tc": {
+          "requests": 16,
+          "bytes": 757289
+        }
+      },
+      "cachePolicy": {
+        "html": {
+          "cacheControl": "max-age=600",
+          "encoding": "gzip"
+        },
+        "css": {
+          "cacheControl": "max-age=600",
+          "encoding": "gzip"
+        },
+        "image": {
+          "cacheControl": "max-age=600",
+          "encoding": null
+        },
+        "font": {
+          "cacheControl": "max-age=600",
+          "encoding": null
+        }
+      },
+      "external": 0,
+      "revalidated": 0,
+      "errors": {},
+      "httpErrors": {},
+      "consoleErrors": {},
+      "largest": [
+        {
+          "path": "/reverse1999-wiki/_astro/common.FcAj64F-.css",
+          "type": "css",
+          "bytes": 184320
+        },
+        {
+          "path": "/reverse1999-wiki/art/characters/sonetto.webp",
+          "type": "image",
+          "bytes": 92622
+        },
+        {
+          "path": "/reverse1999-wiki/_astro/noto-serif-tc-118-600-normal.e5xOg2oP.woff2",
+          "type": "font",
+          "bytes": 61273
+        },
+        {
+          "path": "/reverse1999-wiki/_astro/noto-serif-tc-114-600-normal.sOLxFn2r.woff2",
+          "type": "font",
+          "bytes": 55554
+        },
+        {
+          "path": "/reverse1999-wiki/_astro/noto-serif-tc-115-600-normal.ITUFG-Ue.woff2",
+          "type": "font",
+          "bytes": 53177
+        }
+      ]
+    },
+    {
+      "route": "arcanist-zh-tw",
+      "url": "https://yuanaruru.com/reverse1999-wiki/zh-tw/arcanists/sonetto/",
+      "round": 2,
+      "state": "warm",
+      "lcp": 472,
+      "lcpTag": "IMG",
+      "cls": 0,
+      "fcp": 264,
+      "ttfb": 1.5,
+      "dcl": 502.5,
+      "load": 506.79999999701977,
+      "htmlBody": 103001,
+      "htmlEncoded": 17682,
+      "sidebarBytes": 66968,
+      "articleBytes": 17344,
+      "sidebarLinks": 286,
+      "tables": 4,
+      "tableRowsMax": 12,
+      "overflow": 0,
+      "totals": {
+        "html": {
+          "requests": 1,
+          "bytes": 0,
+          "cacheHits": 1
+        },
+        "css": {
+          "requests": 2,
+          "bytes": 0,
+          "cacheHits": 2
+        },
+        "js": {
+          "requests": 6,
+          "bytes": 0,
+          "cacheHits": 6
+        },
+        "image": {
+          "requests": 2,
+          "bytes": 0,
+          "cacheHits": 2
+        },
+        "font": {
+          "requests": 16,
+          "bytes": 0,
+          "cacheHits": 16
+        },
+        "other": {
+          "requests": 1,
+          "bytes": 0,
+          "cacheHits": 1
+        }
+      },
+      "fontFamilies": {
+        "tc": {
+          "requests": 16,
+          "bytes": 0
+        }
+      },
+      "cachePolicy": {
+        "html": {
+          "cacheControl": "max-age=600",
+          "encoding": "gzip"
+        },
+        "css": {
+          "cacheControl": "max-age=600",
+          "encoding": "gzip"
+        },
+        "image": {
+          "cacheControl": "max-age=600",
+          "encoding": null
+        },
+        "font": {
+          "cacheControl": "max-age=600",
+          "encoding": null
+        }
+      },
+      "external": 0,
+      "revalidated": 0,
+      "errors": {},
+      "httpErrors": {},
+      "consoleErrors": {},
+      "largest": [
+        {
+          "path": "/reverse1999-wiki/zh-tw/arcanists/sonetto/",
+          "type": "html",
+          "bytes": 0
+        },
+        {
+          "path": "/reverse1999-wiki/_astro/common.FcAj64F-.css",
+          "type": "css",
+          "bytes": 0
+        },
+        {
+          "path": "/reverse1999-wiki/_astro/page.cNngjUgL.js",
+          "type": "js",
+          "bytes": 0
+        },
+        {
+          "path": "/reverse1999-wiki/_astro/Search.astro_astro_type_script_index_0_lang.CLC_zGv7.js",
+          "type": "js",
+          "bytes": 0
+        },
+        {
+          "path": "/reverse1999-wiki/_astro/MobileTableOfContents.astro_astro_type_script_index_0_lang.C3fM4Kra.js",
+          "type": "js",
+          "bytes": 0
+        }
+      ]
+    },
+    {
+      "route": "story-long-zh-tw",
+      "url": "https://yuanaruru.com/reverse1999-wiki/zh-tw/story/floor-it-to-the-golden-city/02/",
+      "round": 2,
+      "state": "cold",
+      "lcp": 3004,
+      "lcpTag": "HEADER",
+      "cls": 0,
+      "fcp": 1840,
+      "ttfb": 555.9000000059605,
+      "dcl": 2319.2999999970198,
+      "load": 6628.70000000298,
+      "htmlBody": 113019,
+      "htmlEncoded": 28682,
+      "sidebarBytes": 10696,
+      "articleBytes": 73913,
+      "sidebarLinks": 11,
+      "tables": 1,
+      "tableRowsMax": 7,
+      "overflow": 0,
+      "totals": {
+        "html": {
+          "requests": 1,
+          "bytes": 29121,
+          "cacheHits": 0
+        },
+        "css": {
+          "requests": 2,
+          "bytes": 185703,
+          "cacheHits": 0
+        },
+        "js": {
+          "requests": 6,
+          "bytes": 32312,
+          "cacheHits": 0
+        },
+        "image": {
+          "requests": 1,
+          "bytes": 50626,
+          "cacheHits": 0
+        },
+        "font": {
+          "requests": 18,
+          "bytes": 848015,
+          "cacheHits": 0
+        },
+        "other": {
+          "requests": 1,
+          "bytes": 547,
+          "cacheHits": 0
+        }
+      },
+      "fontFamilies": {
+        "tc": {
+          "requests": 18,
+          "bytes": 848015
+        }
+      },
+      "cachePolicy": {
+        "html": {
+          "cacheControl": "max-age=600",
+          "encoding": "gzip"
+        },
+        "css": {
+          "cacheControl": "max-age=600",
+          "encoding": "gzip"
+        },
+        "image": {
+          "cacheControl": "max-age=600",
+          "encoding": null
+        },
+        "font": {
+          "cacheControl": "max-age=600",
+          "encoding": null
+        }
+      },
+      "external": 0,
+      "revalidated": 0,
+      "errors": {},
+      "httpErrors": {},
+      "consoleErrors": {},
+      "largest": [
+        {
+          "path": "/reverse1999-wiki/_astro/common.FcAj64F-.css",
+          "type": "css",
+          "bytes": 184333
+        },
+        {
+          "path": "/reverse1999-wiki/_astro/noto-serif-tc-118-600-normal.e5xOg2oP.woff2",
+          "type": "font",
+          "bytes": 61389
+        },
+        {
+          "path": "/reverse1999-wiki/_astro/noto-serif-tc-114-600-normal.sOLxFn2r.woff2",
+          "type": "font",
+          "bytes": 55632
+        },
+        {
+          "path": "/reverse1999-wiki/_astro/noto-serif-tc-115-600-normal.ITUFG-Ue.woff2",
+          "type": "font",
+          "bytes": 53139
+        },
+        {
+          "path": "/reverse1999-wiki/_astro/noto-serif-tc-116-600-normal.BrVpd5A_.woff2",
+          "type": "font",
+          "bytes": 52039
+        }
+      ]
+    },
+    {
+      "route": "story-long-zh-tw",
+      "url": "https://yuanaruru.com/reverse1999-wiki/zh-tw/story/floor-it-to-the-golden-city/02/",
+      "round": 2,
+      "state": "warm",
+      "lcp": 292,
+      "lcpTag": "HEADER",
+      "cls": 0,
+      "fcp": 292,
+      "ttfb": 3.6000000089406967,
+      "dcl": 711.1000000089407,
+      "load": 728.9000000059605,
+      "htmlBody": 113019,
+      "htmlEncoded": 28682,
+      "sidebarBytes": 10696,
+      "articleBytes": 73913,
+      "sidebarLinks": 11,
+      "tables": 1,
+      "tableRowsMax": 7,
+      "overflow": 0,
+      "totals": {
+        "html": {
+          "requests": 1,
+          "bytes": 0,
+          "cacheHits": 1
+        },
+        "css": {
+          "requests": 2,
+          "bytes": 0,
+          "cacheHits": 2
+        },
+        "js": {
+          "requests": 6,
+          "bytes": 0,
+          "cacheHits": 6
+        },
+        "image": {
+          "requests": 1,
+          "bytes": 0,
+          "cacheHits": 1
+        },
+        "font": {
+          "requests": 18,
+          "bytes": 0,
+          "cacheHits": 18
+        },
+        "other": {
+          "requests": 1,
+          "bytes": 0,
+          "cacheHits": 1
+        }
+      },
+      "fontFamilies": {
+        "tc": {
+          "requests": 18,
+          "bytes": 0
+        }
+      },
+      "cachePolicy": {
+        "html": {
+          "cacheControl": "max-age=600",
+          "encoding": "gzip"
+        },
+        "css": {
+          "cacheControl": "max-age=600",
+          "encoding": "gzip"
+        },
+        "image": {
+          "cacheControl": "max-age=600",
+          "encoding": null
+        },
+        "font": {
+          "cacheControl": "max-age=600",
+          "encoding": null
+        }
+      },
+      "external": 0,
+      "revalidated": 0,
+      "errors": {},
+      "httpErrors": {},
+      "consoleErrors": {},
+      "largest": [
+        {
+          "path": "/reverse1999-wiki/zh-tw/story/floor-it-to-the-golden-city/02/",
+          "type": "html",
+          "bytes": 0
+        },
+        {
+          "path": "/reverse1999-wiki/_astro/common.FcAj64F-.css",
+          "type": "css",
+          "bytes": 0
+        },
+        {
+          "path": "/reverse1999-wiki/_astro/page.cNngjUgL.js",
+          "type": "js",
+          "bytes": 0
+        },
+        {
+          "path": "/reverse1999-wiki/_astro/Search.astro_astro_type_script_index_0_lang.CLC_zGv7.js",
+          "type": "js",
+          "bytes": 0
+        },
+        {
+          "path": "/reverse1999-wiki/_astro/MobileTableOfContents.astro_astro_type_script_index_0_lang.C3fM4Kra.js",
+          "type": "js",
+          "bytes": 0
+        }
+      ]
+    },
+    {
+      "route": "resonance-zh-tw",
+      "url": "https://yuanaruru.com/reverse1999-wiki/zh-tw/systems/resonance/",
+      "round": 2,
+      "state": "cold",
+      "lcp": 4392,
+      "lcpTag": "HEADER",
+      "cls": 0,
+      "fcp": 1900,
+      "ttfb": 512.8999999910593,
+      "dcl": 2173.2000000029802,
+      "load": 5257.899999991059,
+      "htmlBody": 117014,
+      "htmlEncoded": 21520,
+      "sidebarBytes": 66960,
+      "articleBytes": 31923,
+      "sidebarLinks": 286,
+      "tables": 8,
+      "tableRowsMax": 25,
+      "overflow": 0,
+      "totals": {
+        "html": {
+          "requests": 1,
+          "bytes": 21956,
+          "cacheHits": 0
+        },
+        "css": {
+          "requests": 2,
+          "bytes": 185649,
+          "cacheHits": 0
+        },
+        "js": {
+          "requests": 6,
+          "bytes": 32504,
+          "cacheHits": 0
+        },
+        "image": {
+          "requests": 1,
+          "bytes": 50578,
+          "cacheHits": 0
+        },
+        "font": {
+          "requests": 12,
+          "bytes": 560862,
+          "cacheHits": 0
+        },
+        "other": {
+          "requests": 1,
+          "bytes": 476,
+          "cacheHits": 0
+        }
+      },
+      "fontFamilies": {
+        "tc": {
+          "requests": 12,
+          "bytes": 560862
+        }
+      },
+      "cachePolicy": {
+        "html": {
+          "cacheControl": "max-age=600",
+          "encoding": "gzip"
+        },
+        "css": {
+          "cacheControl": "max-age=600",
+          "encoding": "gzip"
+        },
+        "image": {
+          "cacheControl": "max-age=600",
+          "encoding": null
+        },
+        "font": {
+          "cacheControl": "max-age=600",
+          "encoding": null
+        }
+      },
+      "external": 0,
+      "revalidated": 0,
+      "errors": {},
+      "httpErrors": {},
+      "consoleErrors": {},
+      "largest": [
+        {
+          "path": "/reverse1999-wiki/_astro/common.FcAj64F-.css",
+          "type": "css",
+          "bytes": 184309
+        },
+        {
+          "path": "/reverse1999-wiki/_astro/noto-serif-tc-118-600-normal.e5xOg2oP.woff2",
+          "type": "font",
+          "bytes": 61332
+        },
+        {
+          "path": "/reverse1999-wiki/_astro/noto-serif-tc-114-600-normal.sOLxFn2r.woff2",
+          "type": "font",
+          "bytes": 55592
+        },
+        {
+          "path": "/reverse1999-wiki/_astro/noto-serif-tc-115-600-normal.ITUFG-Ue.woff2",
+          "type": "font",
+          "bytes": 53210
+        },
+        {
+          "path": "/reverse1999-wiki/_astro/noto-serif-tc-119-600-normal.cIoF1_ZL.woff2",
+          "type": "font",
+          "bytes": 51935
+        }
+      ]
+    },
+    {
+      "route": "resonance-zh-tw",
+      "url": "https://yuanaruru.com/reverse1999-wiki/zh-tw/systems/resonance/",
+      "round": 2,
+      "state": "warm",
+      "lcp": 212,
+      "lcpTag": "HEADER",
+      "cls": 0,
+      "fcp": 212,
+      "ttfb": 1,
+      "dcl": 514.7999999970198,
+      "load": 519.7999999970198,
+      "htmlBody": 117014,
+      "htmlEncoded": 21520,
+      "sidebarBytes": 66960,
+      "articleBytes": 31923,
+      "sidebarLinks": 286,
+      "tables": 8,
+      "tableRowsMax": 25,
+      "overflow": 0,
+      "totals": {
+        "html": {
+          "requests": 1,
+          "bytes": 0,
+          "cacheHits": 1
+        },
+        "css": {
+          "requests": 2,
+          "bytes": 0,
+          "cacheHits": 2
+        },
+        "js": {
+          "requests": 6,
+          "bytes": 0,
+          "cacheHits": 6
+        },
+        "image": {
+          "requests": 1,
+          "bytes": 0,
+          "cacheHits": 1
+        },
+        "font": {
+          "requests": 12,
+          "bytes": 0,
+          "cacheHits": 12
+        },
+        "other": {
+          "requests": 1,
+          "bytes": 0,
+          "cacheHits": 1
+        }
+      },
+      "fontFamilies": {
+        "tc": {
+          "requests": 12,
+          "bytes": 0
+        }
+      },
+      "cachePolicy": {
+        "html": {
+          "cacheControl": "max-age=600",
+          "encoding": "gzip"
+        },
+        "css": {
+          "cacheControl": "max-age=600",
+          "encoding": "gzip"
+        },
+        "image": {
+          "cacheControl": "max-age=600",
+          "encoding": null
+        },
+        "font": {
+          "cacheControl": "max-age=600",
+          "encoding": null
+        }
+      },
+      "external": 0,
+      "revalidated": 0,
+      "errors": {},
+      "httpErrors": {},
+      "consoleErrors": {},
+      "largest": [
+        {
+          "path": "/reverse1999-wiki/zh-tw/systems/resonance/",
+          "type": "html",
+          "bytes": 0
+        },
+        {
+          "path": "/reverse1999-wiki/_astro/common.FcAj64F-.css",
+          "type": "css",
+          "bytes": 0
+        },
+        {
+          "path": "/reverse1999-wiki/_astro/page.cNngjUgL.js",
+          "type": "js",
+          "bytes": 0
+        },
+        {
+          "path": "/reverse1999-wiki/_astro/Search.astro_astro_type_script_index_0_lang.CLC_zGv7.js",
+          "type": "js",
+          "bytes": 0
+        },
+        {
+          "path": "/reverse1999-wiki/_astro/MobileTableOfContents.astro_astro_type_script_index_0_lang.C3fM4Kra.js",
+          "type": "js",
+          "bytes": 0
+        }
+      ]
+    },
+    {
+      "route": "home",
+      "url": "https://yuanaruru.com/reverse1999-wiki/",
+      "round": 3,
+      "state": "cold",
+      "lcp": 2720,
+      "lcpTag": "IMG",
+      "cls": 0,
+      "fcp": 2492,
+      "ttfb": 559.0999999940395,
+      "dcl": 2768.4000000059605,
+      "load": 3087.0999999940395,
+      "htmlBody": 98838,
+      "htmlEncoded": 15209,
+      "sidebarBytes": 65293,
+      "articleBytes": 16006,
+      "sidebarLinks": 286,
+      "tables": 2,
+      "tableRowsMax": 6,
+      "overflow": 0,
+      "totals": {
+        "html": {
+          "requests": 1,
+          "bytes": 15637,
+          "cacheHits": 0
+        },
+        "css": {
+          "requests": 2,
+          "bytes": 185801,
+          "cacheHits": 0
+        },
+        "js": {
+          "requests": 6,
+          "bytes": 32406,
+          "cacheHits": 0
+        },
+        "image": {
+          "requests": 2,
+          "bytes": 160781,
+          "cacheHits": 0
+        },
+        "font": {
+          "requests": 1,
+          "bytes": 19046,
+          "cacheHits": 0
+        },
+        "other": {
+          "requests": 1,
+          "bytes": 480,
+          "cacheHits": 0
+        }
+      },
+      "fontFamilies": {
+        "tc": {
+          "requests": 1,
+          "bytes": 19046
+        }
+      },
+      "cachePolicy": {
+        "html": {
+          "cacheControl": "max-age=600",
+          "encoding": "gzip"
+        },
+        "css": {
+          "cacheControl": "max-age=600",
+          "encoding": "gzip"
+        },
+        "image": {
+          "cacheControl": "max-age=600",
+          "encoding": null
+        },
+        "font": {
+          "cacheControl": "max-age=600",
+          "encoding": null
+        }
+      },
+      "external": 0,
+      "revalidated": 0,
+      "errors": {},
+      "httpErrors": {},
+      "consoleErrors": {},
+      "largest": [
+        {
+          "path": "/reverse1999-wiki/_astro/common.FcAj64F-.css",
+          "type": "css",
+          "bytes": 184452
+        },
+        {
+          "path": "/reverse1999-wiki/art/key-visual.webp",
+          "type": "image",
+          "bytes": 110161
+        },
+        {
+          "path": "/reverse1999-wiki/_astro/grain.pZYEsIrY.png",
+          "type": "image",
+          "bytes": 50620
+        },
+        {
+          "path": "/reverse1999-wiki/_astro/ui-core.BBiIEyCU.js",
+          "type": "js",
+          "bytes": 27236
+        },
+        {
+          "path": "/reverse1999-wiki/_astro/noto-serif-tc-latin-600-normal.Cq080lCI.woff2",
+          "type": "font",
+          "bytes": 19046
+        }
+      ]
+    },
+    {
+      "route": "home",
+      "url": "https://yuanaruru.com/reverse1999-wiki/",
+      "round": 3,
+      "state": "warm",
+      "lcp": 404,
+      "lcpTag": "IMG",
+      "cls": 0,
+      "fcp": 192,
+      "ttfb": 1.5,
+      "dcl": 395.1000000089407,
+      "load": 402.40000000596046,
+      "htmlBody": 98838,
+      "htmlEncoded": 15209,
+      "sidebarBytes": 65293,
+      "articleBytes": 16006,
+      "sidebarLinks": 286,
+      "tables": 2,
+      "tableRowsMax": 6,
+      "overflow": 0,
+      "totals": {
+        "html": {
+          "requests": 1,
+          "bytes": 0,
+          "cacheHits": 1
+        },
+        "css": {
+          "requests": 2,
+          "bytes": 0,
+          "cacheHits": 2
+        },
+        "js": {
+          "requests": 6,
+          "bytes": 0,
+          "cacheHits": 6
+        },
+        "image": {
+          "requests": 2,
+          "bytes": 0,
+          "cacheHits": 2
+        },
+        "font": {
+          "requests": 1,
+          "bytes": 0,
+          "cacheHits": 1
+        },
+        "other": {
+          "requests": 1,
+          "bytes": 0,
+          "cacheHits": 1
+        }
+      },
+      "fontFamilies": {
+        "tc": {
+          "requests": 1,
+          "bytes": 0
+        }
+      },
+      "cachePolicy": {
+        "html": {
+          "cacheControl": "max-age=600",
+          "encoding": "gzip"
+        },
+        "css": {
+          "cacheControl": "max-age=600",
+          "encoding": "gzip"
+        },
+        "image": {
+          "cacheControl": "max-age=600",
+          "encoding": null
+        },
+        "font": {
+          "cacheControl": "max-age=600",
+          "encoding": null
+        }
+      },
+      "external": 0,
+      "revalidated": 0,
+      "errors": {},
+      "httpErrors": {},
+      "consoleErrors": {},
+      "largest": [
+        {
+          "path": "/reverse1999-wiki/",
+          "type": "html",
+          "bytes": 0
+        },
+        {
+          "path": "/reverse1999-wiki/_astro/common.FcAj64F-.css",
+          "type": "css",
+          "bytes": 0
+        },
+        {
+          "path": "/reverse1999-wiki/_astro/page.cNngjUgL.js",
+          "type": "js",
+          "bytes": 0
+        },
+        {
+          "path": "/reverse1999-wiki/_astro/Search.astro_astro_type_script_index_0_lang.CLC_zGv7.js",
+          "type": "js",
+          "bytes": 0
+        },
+        {
+          "path": "/reverse1999-wiki/_astro/MobileTableOfContents.astro_astro_type_script_index_0_lang.C3fM4Kra.js",
+          "type": "js",
+          "bytes": 0
+        }
+      ]
+    },
+    {
+      "route": "arcanist-zh-tw",
+      "url": "https://yuanaruru.com/reverse1999-wiki/zh-tw/arcanists/sonetto/",
+      "round": 3,
+      "state": "cold",
+      "lcp": 2544,
+      "lcpTag": "IMG",
+      "cls": 0,
+      "fcp": 2296,
+      "ttfb": 468.59999999403954,
+      "dcl": 3140.8999999910593,
+      "load": 8475.20000000298,
+      "htmlBody": 103001,
+      "htmlEncoded": 17682,
+      "sidebarBytes": 66968,
+      "articleBytes": 17344,
+      "sidebarLinks": 286,
+      "tables": 4,
+      "tableRowsMax": 12,
+      "overflow": 0,
+      "totals": {
+        "html": {
+          "requests": 1,
+          "bytes": 18121,
+          "cacheHits": 0
+        },
+        "css": {
+          "requests": 2,
+          "bytes": 185550,
+          "cacheHits": 0
+        },
+        "js": {
+          "requests": 6,
+          "bytes": 32609,
+          "cacheHits": 0
+        },
+        "image": {
+          "requests": 2,
+          "bytes": 143181,
+          "cacheHits": 0
+        },
+        "font": {
+          "requests": 16,
+          "bytes": 758686,
+          "cacheHits": 0
+        },
+        "other": {
+          "requests": 1,
+          "bytes": 480,
+          "cacheHits": 0
+        }
+      },
+      "fontFamilies": {
+        "tc": {
+          "requests": 16,
+          "bytes": 758686
+        }
+      },
+      "cachePolicy": {
+        "html": {
+          "cacheControl": "max-age=600",
+          "encoding": "gzip"
+        },
+        "css": {
+          "cacheControl": "max-age=600",
+          "encoding": "gzip"
+        },
+        "image": {
+          "cacheControl": "max-age=600",
+          "encoding": null
+        },
+        "font": {
+          "cacheControl": "max-age=600",
+          "encoding": null
+        }
+      },
+      "external": 0,
+      "revalidated": 0,
+      "errors": {},
+      "httpErrors": {},
+      "consoleErrors": {},
+      "largest": [
+        {
+          "path": "/reverse1999-wiki/_astro/common.FcAj64F-.css",
+          "type": "css",
+          "bytes": 184330
+        },
+        {
+          "path": "/reverse1999-wiki/art/characters/sonetto.webp",
+          "type": "image",
+          "bytes": 92621
+        },
+        {
+          "path": "/reverse1999-wiki/_astro/noto-serif-tc-118-600-normal.e5xOg2oP.woff2",
+          "type": "font",
+          "bytes": 61282
+        },
+        {
+          "path": "/reverse1999-wiki/_astro/noto-serif-tc-114-600-normal.sOLxFn2r.woff2",
+          "type": "font",
+          "bytes": 55688
+        },
+        {
+          "path": "/reverse1999-wiki/_astro/noto-serif-tc-115-600-normal.ITUFG-Ue.woff2",
+          "type": "font",
+          "bytes": 53340
+        }
+      ]
+    },
+    {
+      "route": "arcanist-zh-tw",
+      "url": "https://yuanaruru.com/reverse1999-wiki/zh-tw/arcanists/sonetto/",
+      "round": 3,
+      "state": "warm",
+      "lcp": 1700,
+      "lcpTag": "IMG",
+      "cls": 0,
+      "fcp": 536,
+      "ttfb": 1.2000000029802322,
+      "dcl": 1941.6000000089407,
+      "load": 1973.2000000029802,
+      "htmlBody": 103001,
+      "htmlEncoded": 17682,
+      "sidebarBytes": 66968,
+      "articleBytes": 17344,
+      "sidebarLinks": 286,
+      "tables": 4,
+      "tableRowsMax": 12,
+      "overflow": 0,
+      "totals": {
+        "html": {
+          "requests": 1,
+          "bytes": 0,
+          "cacheHits": 1
+        },
+        "css": {
+          "requests": 2,
+          "bytes": 0,
+          "cacheHits": 2
+        },
+        "js": {
+          "requests": 6,
+          "bytes": 0,
+          "cacheHits": 6
+        },
+        "image": {
+          "requests": 2,
+          "bytes": 0,
+          "cacheHits": 2
+        },
+        "font": {
+          "requests": 16,
+          "bytes": 0,
+          "cacheHits": 16
+        },
+        "other": {
+          "requests": 1,
+          "bytes": 0,
+          "cacheHits": 1
+        }
+      },
+      "fontFamilies": {
+        "tc": {
+          "requests": 16,
+          "bytes": 0
+        }
+      },
+      "cachePolicy": {
+        "html": {
+          "cacheControl": "max-age=600",
+          "encoding": "gzip"
+        },
+        "css": {
+          "cacheControl": "max-age=600",
+          "encoding": "gzip"
+        },
+        "image": {
+          "cacheControl": "max-age=600",
+          "encoding": null
+        },
+        "font": {
+          "cacheControl": "max-age=600",
+          "encoding": null
+        }
+      },
+      "external": 0,
+      "revalidated": 0,
+      "errors": {},
+      "httpErrors": {},
+      "consoleErrors": {},
+      "largest": [
+        {
+          "path": "/reverse1999-wiki/zh-tw/arcanists/sonetto/",
+          "type": "html",
+          "bytes": 0
+        },
+        {
+          "path": "/reverse1999-wiki/_astro/common.FcAj64F-.css",
+          "type": "css",
+          "bytes": 0
+        },
+        {
+          "path": "/reverse1999-wiki/_astro/page.cNngjUgL.js",
+          "type": "js",
+          "bytes": 0
+        },
+        {
+          "path": "/reverse1999-wiki/_astro/Search.astro_astro_type_script_index_0_lang.CLC_zGv7.js",
+          "type": "js",
+          "bytes": 0
+        },
+        {
+          "path": "/reverse1999-wiki/_astro/MobileTableOfContents.astro_astro_type_script_index_0_lang.C3fM4Kra.js",
+          "type": "js",
+          "bytes": 0
+        }
+      ]
+    },
+    {
+      "route": "story-long-zh-tw",
+      "url": "https://yuanaruru.com/reverse1999-wiki/zh-tw/story/floor-it-to-the-golden-city/02/",
+      "round": 3,
+      "state": "cold",
+      "lcp": 13192,
+      "lcpTag": "HEADER",
+      "cls": 0,
+      "fcp": 6084,
+      "ttfb": 3326.800000011921,
+      "dcl": 12999.5,
+      "load": 19336.20000000298,
+      "htmlBody": 113019,
+      "htmlEncoded": 28682,
+      "sidebarBytes": 10696,
+      "articleBytes": 73913,
+      "sidebarLinks": 11,
+      "tables": 1,
+      "tableRowsMax": 7,
+      "overflow": 0,
+      "totals": {
+        "html": {
+          "requests": 1,
+          "bytes": 29120,
+          "cacheHits": 0
+        },
+        "css": {
+          "requests": 2,
+          "bytes": 185570,
+          "cacheHits": 0
+        },
+        "js": {
+          "requests": 6,
+          "bytes": 32469,
+          "cacheHits": 0
+        },
+        "image": {
+          "requests": 1,
+          "bytes": 50657,
+          "cacheHits": 0
+        },
+        "font": {
+          "requests": 18,
+          "bytes": 847992,
+          "cacheHits": 0
+        },
+        "other": {
+          "requests": 1,
+          "bytes": 0,
+          "cacheHits": 0
+        }
+      },
+      "fontFamilies": {
+        "tc": {
+          "requests": 18,
+          "bytes": 847992
+        }
+      },
+      "cachePolicy": {
+        "html": {
+          "cacheControl": "max-age=600",
+          "encoding": "gzip"
+        },
+        "css": {
+          "cacheControl": "max-age=600",
+          "encoding": "gzip"
+        },
+        "image": {
+          "cacheControl": "max-age=600",
+          "encoding": null
+        },
+        "font": {
+          "cacheControl": "max-age=600",
+          "encoding": null
+        }
+      },
+      "external": 0,
+      "revalidated": 0,
+      "errors": {},
+      "httpErrors": {},
+      "consoleErrors": {},
+      "largest": [
+        {
+          "path": "/reverse1999-wiki/_astro/common.FcAj64F-.css",
+          "type": "css",
+          "bytes": 184351
+        },
+        {
+          "path": "/reverse1999-wiki/_astro/noto-serif-tc-118-600-normal.e5xOg2oP.woff2",
+          "type": "font",
+          "bytes": 61277
+        },
+        {
+          "path": "/reverse1999-wiki/_astro/noto-serif-tc-114-600-normal.sOLxFn2r.woff2",
+          "type": "font",
+          "bytes": 55581
+        },
+        {
+          "path": "/reverse1999-wiki/_astro/noto-serif-tc-115-600-normal.ITUFG-Ue.woff2",
+          "type": "font",
+          "bytes": 53244
+        },
+        {
+          "path": "/reverse1999-wiki/_astro/noto-serif-tc-116-600-normal.BrVpd5A_.woff2",
+          "type": "font",
+          "bytes": 52052
+        }
+      ]
+    },
+    {
+      "route": "story-long-zh-tw",
+      "url": "https://yuanaruru.com/reverse1999-wiki/zh-tw/story/floor-it-to-the-golden-city/02/",
+      "round": 3,
+      "state": "warm",
+      "lcp": 10904,
+      "lcpTag": "HEADER",
+      "cls": 0,
+      "fcp": 10904,
+      "ttfb": 10290.89999999106,
+      "dcl": 14156.09999999404,
+      "load": 14235.199999988079,
+      "htmlBody": 113019,
+      "htmlEncoded": 28682,
+      "sidebarBytes": 10696,
+      "articleBytes": 73913,
+      "sidebarLinks": 11,
+      "tables": 1,
+      "tableRowsMax": 7,
+      "overflow": 0,
+      "totals": {
+        "html": {
+          "requests": 1,
+          "bytes": 0,
+          "cacheHits": 1
+        },
+        "css": {
+          "requests": 2,
+          "bytes": 0,
+          "cacheHits": 2
+        },
+        "js": {
+          "requests": 6,
+          "bytes": 0,
+          "cacheHits": 6
+        },
+        "image": {
+          "requests": 1,
+          "bytes": 0,
+          "cacheHits": 1
+        },
+        "font": {
+          "requests": 18,
+          "bytes": 0,
+          "cacheHits": 18
+        },
+        "other": {
+          "requests": 1,
+          "bytes": 0,
+          "cacheHits": 1
+        }
+      },
+      "fontFamilies": {
+        "tc": {
+          "requests": 18,
+          "bytes": 0
+        }
+      },
+      "cachePolicy": {
+        "html": {
+          "cacheControl": "max-age=600",
+          "encoding": "gzip"
+        },
+        "css": {
+          "cacheControl": "max-age=600",
+          "encoding": "gzip"
+        },
+        "image": {
+          "cacheControl": "max-age=600",
+          "encoding": null
+        },
+        "font": {
+          "cacheControl": "max-age=600",
+          "encoding": null
+        }
+      },
+      "external": 0,
+      "revalidated": 0,
+      "errors": {},
+      "httpErrors": {},
+      "consoleErrors": {},
+      "largest": [
+        {
+          "path": "/reverse1999-wiki/zh-tw/story/floor-it-to-the-golden-city/02/",
+          "type": "html",
+          "bytes": 0
+        },
+        {
+          "path": "/reverse1999-wiki/_astro/common.FcAj64F-.css",
+          "type": "css",
+          "bytes": 0
+        },
+        {
+          "path": "/reverse1999-wiki/_astro/page.cNngjUgL.js",
+          "type": "js",
+          "bytes": 0
+        },
+        {
+          "path": "/reverse1999-wiki/_astro/Search.astro_astro_type_script_index_0_lang.CLC_zGv7.js",
+          "type": "js",
+          "bytes": 0
+        },
+        {
+          "path": "/reverse1999-wiki/_astro/MobileTableOfContents.astro_astro_type_script_index_0_lang.C3fM4Kra.js",
+          "type": "js",
+          "bytes": 0
+        }
+      ]
+    },
+    {
+      "route": "resonance-zh-tw",
+      "url": "https://yuanaruru.com/reverse1999-wiki/zh-tw/systems/resonance/",
+      "round": 3,
+      "state": "cold",
+      "lcp": 7176,
+      "lcpTag": "HEADER",
+      "cls": 0,
+      "fcp": 6068,
+      "ttfb": 3533.9000000059605,
+      "dcl": 8434.90000000596,
+      "load": 10006.79999999702,
+      "htmlBody": 117014,
+      "htmlEncoded": 21520,
+      "sidebarBytes": 66960,
+      "articleBytes": 31923,
+      "sidebarLinks": 286,
+      "tables": 8,
+      "tableRowsMax": 25,
+      "overflow": 0,
+      "totals": {
+        "html": {
+          "requests": 1,
+          "bytes": 21956,
+          "cacheHits": 0
+        },
+        "css": {
+          "requests": 2,
+          "bytes": 185685,
+          "cacheHits": 0
+        },
+        "js": {
+          "requests": 6,
+          "bytes": 32416,
+          "cacheHits": 0
+        },
+        "image": {
+          "requests": 1,
+          "bytes": 50547,
+          "cacheHits": 0
+        },
+        "font": {
+          "requests": 12,
+          "bytes": 561096,
+          "cacheHits": 0
+        },
+        "other": {
+          "requests": 1,
+          "bytes": 493,
+          "cacheHits": 0
+        }
+      },
+      "fontFamilies": {
+        "tc": {
+          "requests": 12,
+          "bytes": 561096
+        }
+      },
+      "cachePolicy": {
+        "html": {
+          "cacheControl": "max-age=600",
+          "encoding": "gzip"
+        },
+        "css": {
+          "cacheControl": "max-age=600",
+          "encoding": "gzip"
+        },
+        "image": {
+          "cacheControl": "max-age=600",
+          "encoding": null
+        },
+        "font": {
+          "cacheControl": "max-age=600",
+          "encoding": null
+        }
+      },
+      "external": 0,
+      "revalidated": 0,
+      "errors": {},
+      "httpErrors": {},
+      "consoleErrors": {},
+      "largest": [
+        {
+          "path": "/reverse1999-wiki/_astro/common.FcAj64F-.css",
+          "type": "css",
+          "bytes": 184314
+        },
+        {
+          "path": "/reverse1999-wiki/_astro/noto-serif-tc-118-600-normal.e5xOg2oP.woff2",
+          "type": "font",
+          "bytes": 61403
+        },
+        {
+          "path": "/reverse1999-wiki/_astro/noto-serif-tc-114-600-normal.sOLxFn2r.woff2",
+          "type": "font",
+          "bytes": 55612
+        },
+        {
+          "path": "/reverse1999-wiki/_astro/noto-serif-tc-115-600-normal.ITUFG-Ue.woff2",
+          "type": "font",
+          "bytes": 53258
+        },
+        {
+          "path": "/reverse1999-wiki/_astro/noto-serif-tc-119-600-normal.cIoF1_ZL.woff2",
+          "type": "font",
+          "bytes": 51946
+        }
+      ]
+    },
+    {
+      "route": "resonance-zh-tw",
+      "url": "https://yuanaruru.com/reverse1999-wiki/zh-tw/systems/resonance/",
+      "round": 3,
+      "state": "warm",
+      "lcp": 452,
+      "lcpTag": "HEADER",
+      "cls": 0,
+      "fcp": 452,
+      "ttfb": 1.5999999940395355,
+      "dcl": 1145.8999999910593,
+      "load": 1162,
+      "htmlBody": 117014,
+      "htmlEncoded": 21520,
+      "sidebarBytes": 66960,
+      "articleBytes": 31923,
+      "sidebarLinks": 286,
+      "tables": 8,
+      "tableRowsMax": 25,
+      "overflow": 0,
+      "totals": {
+        "html": {
+          "requests": 1,
+          "bytes": 0,
+          "cacheHits": 1
+        },
+        "css": {
+          "requests": 2,
+          "bytes": 0,
+          "cacheHits": 2
+        },
+        "js": {
+          "requests": 6,
+          "bytes": 0,
+          "cacheHits": 6
+        },
+        "image": {
+          "requests": 1,
+          "bytes": 0,
+          "cacheHits": 1
+        },
+        "font": {
+          "requests": 12,
+          "bytes": 0,
+          "cacheHits": 12
+        },
+        "other": {
+          "requests": 1,
+          "bytes": 0,
+          "cacheHits": 1
+        }
+      },
+      "fontFamilies": {
+        "tc": {
+          "requests": 12,
+          "bytes": 0
+        }
+      },
+      "cachePolicy": {
+        "html": {
+          "cacheControl": "max-age=600",
+          "encoding": "gzip"
+        },
+        "css": {
+          "cacheControl": "max-age=600",
+          "encoding": "gzip"
+        },
+        "image": {
+          "cacheControl": "max-age=600",
+          "encoding": null
+        },
+        "font": {
+          "cacheControl": "max-age=600",
+          "encoding": null
+        }
+      },
+      "external": 0,
+      "revalidated": 0,
+      "errors": {},
+      "httpErrors": {},
+      "consoleErrors": {},
+      "largest": [
+        {
+          "path": "/reverse1999-wiki/zh-tw/systems/resonance/",
+          "type": "html",
+          "bytes": 0
+        },
+        {
+          "path": "/reverse1999-wiki/_astro/common.FcAj64F-.css",
+          "type": "css",
+          "bytes": 0
+        },
+        {
+          "path": "/reverse1999-wiki/_astro/page.cNngjUgL.js",
+          "type": "js",
+          "bytes": 0
+        },
+        {
+          "path": "/reverse1999-wiki/_astro/Search.astro_astro_type_script_index_0_lang.CLC_zGv7.js",
+          "type": "js",
+          "bytes": 0
+        },
+        {
+          "path": "/reverse1999-wiki/_astro/MobileTableOfContents.astro_astro_type_script_index_0_lang.C3fM4Kra.js",
+          "type": "js",
+          "bytes": 0
+        }
+      ]
+    }
+  ]
+}
